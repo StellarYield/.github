@@ -1,4 +1,3 @@
-# .github
 # StellarYield
 
 Vault infrastructure for tokenized real-world assets on Stellar, built with Soroban.
